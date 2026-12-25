@@ -1623,6 +1623,18 @@ export const mockLicenseData: { [key: string]: LicenseDetails } = {
     bloodGroup: 'N/A',
     imageUrl: '/BAKHTULLAH.jpg'
   },
+  '2120364485625': {
+    cnic: '21203-6448562-5',
+    name: 'HIDAYAT KHAN',
+    fatherName: 'JEHANGIR KHAN',
+    licenseNumber: '19000009278',
+    licenseType: 'LTV,HTV ONLY',
+    issueDate: '19-03-2025',
+    expiryDate: '18-02-2030',
+    address: "null",
+    bloodGroup: 'B+ve',
+    imageUrl: '/HIDAYAT.jpg'
+  },
 };
 
 
