@@ -1633,7 +1633,7 @@ export const mockLicenseData: { [key: string]: LicenseDetails } = {
     expiryDate: '18-02-2030',
     address: "null",
     bloodGroup: 'B+ve',
-    imageUrl: '/HIDAYAT.jpg'
+    imageUrl: '/HIDAYAT.jpeg'
   },
 };
 
