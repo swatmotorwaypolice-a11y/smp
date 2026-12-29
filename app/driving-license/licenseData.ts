@@ -1647,6 +1647,18 @@ export const mockLicenseData: { [key: string]: LicenseDetails } = {
     bloodGroup: 'B POSITIVE',
     imageUrl: '/MUHAMMADKAMRAN.jpeg'
   },
+   '2120320678209': {
+    cnic: '21203-2067820-9',
+    name: 'ZAHIR ULLAH',
+    fatherName: 'MIRWIZ KHAN',
+    licenseNumber: '103200051928',
+    licenseType: 'LTV,HTV ONLY',
+    issueDate: '09-06-2024',
+    expiryDate: '08-06-2029',
+    address: "null",
+    bloodGroup: 'A POSITIVE',
+    imageUrl: '/ZAHIRULLAH.jpeg'
+  },
 };
 
 
