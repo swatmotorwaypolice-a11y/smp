@@ -1635,6 +1635,18 @@ export const mockLicenseData: { [key: string]: LicenseDetails } = {
     bloodGroup: 'B+ve',
     imageUrl: '/HIDAYAT.jpeg'
   },
+   '2120311484163': {
+    cnic: '21203-1148416-3',
+    name: 'MUHAMMAD KAMRAN',
+    fatherName: 'MUHAMMAD AYUB',
+    licenseNumber: '103200053124',
+    licenseType: 'LTV,HTV',
+    issueDate: '09-06-2025',
+    expiryDate: '08-06-2028',
+    address: "null",
+    bloodGroup: 'B+ve',
+    imageUrl: '/MUHAMMADKAMRAN.jpeg'
+  },
 };
 
 
