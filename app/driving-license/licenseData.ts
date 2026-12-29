@@ -711,18 +711,6 @@ export const mockLicenseData: { [key: string]: LicenseDetails } = {
     bloodGroup: 'N/A',
     imageUrl: '/hasam.jpg'
   },
-  '2120346555297': {
-    cnic: '21203-4655529-7',
-    name: 'GUL SHAD',
-    fatherName: 'GHANI GUL',
-    licenseNumber: '00000098721',
-    licenseType: 'HTV ONLY',
-    issueDate: '14-04-2025',
-    expiryDate: '17-03-2030',
-    address: "null",
-    bloodGroup: 'N/A',
-    imageUrl: '/GULSHAD.jpg'
-  },
   
   '2120396044937': {
     cnic: '21203-9604493-7',
