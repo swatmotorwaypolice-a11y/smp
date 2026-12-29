@@ -1644,7 +1644,7 @@ export const mockLicenseData: { [key: string]: LicenseDetails } = {
     issueDate: '09-06-2025',
     expiryDate: '08-06-2028',
     address: "null",
-    bloodGroup: 'B+ve',
+    bloodGroup: 'B POSITIVE',
     imageUrl: '/MUHAMMADKAMRAN.jpeg'
   },
 };
