@@ -1628,9 +1628,9 @@ export const mockLicenseData: { [key: string]: LicenseDetails } = {
     name: 'MUHAMMAD KAMRAN',
     fatherName: 'MUHAMMAD AYUB',
     licenseNumber: '103200053124',
-    licenseType: 'LTV,HTV',
+    licenseType: 'LTV,HTV ONLY',
     issueDate: '09-06-2025',
-    expiryDate: '08-06-2028',
+    expiryDate: '08-06-2030',
     address: "null",
     bloodGroup: 'B POSITIVE',
     imageUrl: '/MUHAMMADKAMRAN.jpeg'
