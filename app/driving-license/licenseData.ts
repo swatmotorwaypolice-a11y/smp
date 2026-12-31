@@ -1647,6 +1647,30 @@ export const mockLicenseData: { [key: string]: LicenseDetails } = {
     bloodGroup: 'A POSITIVE',
     imageUrl: '/ZAHIRULLAH.jpeg'
   },
+  '3710238809185': {
+    cnic: '37102-3880918-5',
+    name: 'YASIR MEHMOOD',
+    fatherName: 'MUHAMMAD NAWAZ',
+    licenseNumber: '10320004578',
+    licenseType: 'LTV,HTV ONLY',
+    issueDate: '06-02-2024',
+    expiryDate: '05-02-2029',
+    address: "null",
+    bloodGroup: 'A POSITIVE',
+    imageUrl: '/YASIRMEHMOOD.jpeg'
+  },
+  '2120373189573': {
+    cnic: '21203-7318957-3',
+    name: 'RAKHMAN UDDIN',
+    fatherName: 'ZAHEER U DIN',
+    licenseNumber: '10320007468',
+    licenseType: 'HTV ONLY',
+    issueDate: '09-03-2025',
+    expiryDate: '08-03-2030',
+    address: "null",
+    bloodGroup: 'A POSITIVE',
+    imageUrl: '/RAKHMANAUDDIN.jpeg'
+  },
 };
 
 
